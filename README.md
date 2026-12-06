@@ -19,5 +19,8 @@ The project uses Python to perform keyword extraction, calculate keyword co-occu
 ```text
 Project-3/
 ├── notebook.ipynb
-└── keywords_data.csv
+├── README.md
+├── report.pdf
+└── data/
+    └── keywords_data.csv
 ```
